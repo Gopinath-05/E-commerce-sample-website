@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShoeMart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Shoe Mart</div>
+        <ul class="menu">
+            <li>Home</li>
+            <li>Shop</li>
+            <li>New Arrivals</li>
+            <li>Cart</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Premium Shoes Collection</h1>
+        <p>Style meets comfort. Walk with confidence.</p>
+    </section>
+    <section class="products">
+        <h2>Featured Shoes</h2>
+        <div class="product-grid">
+            <div class="card">
+                <img src="puma.png" />
+                <h3>Nike Air Max</h3>
+                <p>₹2999</p>
+                <button onclick="addToCart(2999)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="puma3.jpg" />
+                <h3>Adidas Runner</h3>
+                <p>₹2499</p>
+                <button onclick="addToCart(2499)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="shoe.jpg" />
+                <h3>Puma Sports</h3>
+                <p>₹1999</p>
+                <button onclick="addToCart(1999)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="nike4.jpg" />
+                <h3>Reebok Classic</h3>
+                <p>₹1799</p>
+                <button onclick="addToCart(1799)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="nike2.jpg" />
+                <h3>Campus Casual</h3>
+                <p>₹1299</p>
+                <button onclick="addToCart(1299)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="casual.jpg" />
+                <h3>Woodland Boot</h3>
+                <p>₹3499</p>
+                <button onclick="addToCart(3499)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <section class="cart">
+        <h2>Your Cart</h2>
+        <p>Total: ₹<span id="total">0</span></p>
+        <p>GST (5%): ₹<span id="gst">0</span></p>
+        <h3>Grand Total: ₹<span id="grand">0</span></h3>
+        <button class="pay" onclick="payNow()">Proceed to Payment</button>
+        <button class="email" onclick="sendEmail()">Send Bill to Email</button>
+    </section>
+    <footer>
+        <p>© 2026 Shoe Mart.All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
